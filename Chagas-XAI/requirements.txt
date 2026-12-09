@@ -1,4 +1,4 @@
-Python 3.11.15
+Python==3.11.15
 pypots==1.1
 matplotlib==3.10.8
 streamlit==1.56.0
